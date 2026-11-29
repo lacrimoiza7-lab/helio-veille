@@ -1,54 +1,54 @@
 {
-  "collecte_le": "2026-11-28T16:35:39+00:00",
+  "collecte_le": "2026-11-29T01:00:09+00:00",
   "sources": {
     "vent": {
       "ok": true,
-      "recus": 1434,
-      "nouveaux": 626,
+      "recus": 1435,
+      "nouveaux": 504,
       "fenetre_h": 23.9,
-      "dernier": "2026-11-28T16:30:00+00:00"
+      "dernier": "2026-11-29T00:55:00+00:00"
     },
     "mag": {
       "ok": true,
-      "recus": 1438,
-      "nouveaux": 627,
-      "fenetre_h": 23.9,
-      "dernier": "2026-11-28T16:31:00+00:00"
+      "recus": 1439,
+      "nouveaux": 505,
+      "fenetre_h": 24.0,
+      "dernier": "2026-11-29T00:56:00+00:00"
     },
     "kp": {
       "ok": true,
       "recus": 358,
       "nouveaux": 358,
       "fenetre_h": 6.0,
-      "dernier": "2026-11-28T16:32:00+00:00"
+      "dernier": "2026-11-29T00:56:00+00:00"
     },
     "rayons_x": {
       "ok": true,
       "recus": 358,
       "nouveaux": 358,
       "fenetre_h": 6.0,
-      "dernier": "2026-11-28T16:32:00+00:00"
+      "dernier": "2026-11-29T00:57:00+00:00"
     },
     "f107": {
       "ok": true,
       "recus": 122,
-      "nouveaux": 0,
+      "nouveaux": 3,
       "fenetre_h": 965.0,
-      "dernier": "2026-11-27T22:00:00+00:00"
+      "dernier": "2026-11-28T22:00:00+00:00"
     },
     "seismes": {
       "ok": true,
-      "recus": 221,
-      "nouveaux": 86,
+      "recus": 294,
+      "nouveaux": 152,
       "fenetre_h": 23.9,
-      "dernier": "2026-11-28T16:28:44.630000+00:00"
+      "dernier": "2026-11-29T00:52:36.385000+00:00"
     },
     "aurore": {
       "ok": true,
       "recus": 1,
       "nouveaux": 1,
       "fenetre_h": 0.0,
-      "dernier": "2026-11-28T16:27:00+00:00"
+      "dernier": "2026-11-29T00:53:00+00:00"
     }
   },
   "purges": 0
