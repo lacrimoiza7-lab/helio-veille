@@ -1,51 +1,54 @@
 {
-  "collecte_le": "2026-12-05T16:47:04+00:00",
+  "collecte_le": "2026-12-06T01:26:20+00:00",
   "sources": {
     "vent": {
       "ok": true,
-      "recus": 1420,
-      "nouveaux": 652,
+      "recus": 1437,
+      "nouveaux": 521,
       "fenetre_h": 23.9,
-      "dernier": "2026-12-05T16:41:00+00:00"
+      "dernier": "2026-12-06T01:22:00+00:00"
     },
     "mag": {
       "ok": true,
-      "recus": 1424,
-      "nouveaux": 655,
-      "fenetre_h": 23.9,
-      "dernier": "2026-12-05T16:43:00+00:00"
+      "recus": 1439,
+      "nouveaux": 520,
+      "fenetre_h": 24.0,
+      "dernier": "2026-12-06T01:23:00+00:00"
     },
     "kp": {
-      "ok": false,
-      "erreur": "Extra data: line 1 column 27848 (char 27847)"
+      "ok": true,
+      "recus": 358,
+      "nouveaux": 358,
+      "fenetre_h": 6.0,
+      "dernier": "2026-12-06T01:22:00+00:00"
     },
     "rayons_x": {
       "ok": true,
       "recus": 358,
       "nouveaux": 358,
       "fenetre_h": 6.0,
-      "dernier": "2026-12-05T16:44:00+00:00"
+      "dernier": "2026-12-06T01:23:00+00:00"
     },
     "f107": {
       "ok": true,
       "recus": 123,
-      "nouveaux": 0,
+      "nouveaux": 3,
       "fenetre_h": 965.0,
-      "dernier": "2026-12-04T22:00:00+00:00"
+      "dernier": "2026-12-05T22:00:00+00:00"
     },
     "seismes": {
       "ok": true,
-      "recus": 263,
-      "nouveaux": 118,
+      "recus": 238,
+      "nouveaux": 91,
       "fenetre_h": 23.8,
-      "dernier": "2026-12-05T16:38:45.020000+00:00"
+      "dernier": "2026-12-06T01:22:33.801000+00:00"
     },
     "aurore": {
       "ok": true,
       "recus": 1,
       "nouveaux": 1,
       "fenetre_h": 0.0,
-      "dernier": "2026-12-05T16:42:00+00:00"
+      "dernier": "2026-12-06T01:17:00+00:00"
     }
   },
   "purges": 0
